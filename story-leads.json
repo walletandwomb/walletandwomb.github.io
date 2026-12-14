@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-12-14T14:54:46.630Z",
+  "source": "EWENE monthly county snapshots",
+  "leadCount": 5,
+  "leads": [
+    {
+      "id": 1,
+      "title": "The 'ANC Chasm': Investigating Persistent High Dropout Rates in Marginalised Counties",
+      "county": "West Pokot, Tana River, Samburu",
+      "priority": "High",
+      "data_signal": "Consistently high ANC dropout rates (>70%) across August, September, and October 2026, specifically in West Pokot (81.3% in Oct), Tana River (78.3% in Oct), and Samburu (72.6% in Sept).",
+      "why_it_matters": "High dropout rates between the first and final antenatal visits are a leading indicator of barriers to continuum-of-care, potentially leaving high-risk pregnancies unmonitored and increasing neonatal/maternal vulnerability.",
+      "accountability_questions": "Are supply chain issues for nutrition supplements or clinical staffing shortages causing these dropouts? Does the county health budget prioritize last-mile outreach or facility-based care?",
+      "suggested_sources": "County Health Executive (CECM), local community health volunteers (CHVs), women’s groups in rural wards, and facility in-charges.",
+      "next_steps": "Map the geographic distribution of facilities with the highest dropouts against budget allocations for mobile clinics and community health strategy implementations.",
+      "caveats": "Figures track facility records; these do not capture home births or migrations to neighboring counties for delivery."
+    },
+    {
+      "id": 2,
+      "title": "Spiking MMR in Lamu: Statistical Blip or Care Crisis?",
+      "county": "Lamu",
+      "priority": "Critical",
+      "data_signal": "Maternal Mortality Ratio (MMR) reported at 442.5/100k in August and 740.7/100k in September 2026. Data shows 2 deaths on 270 live births in Sept.",
+      "why_it_matters": "Lamu consistently records some of the highest MMR spikes in this dataset. A ratio near 740 is statistically alarming and indicates a potential failure in emergency obstetric care (EmOC) or referral pathways.",
+      "accountability_questions": "Why are maternal outcomes fluctuating so sharply in a small-volume facility environment? Are deaths occurring due to delays in transport or lack of blood supplies/surgical theatre readiness?",
+      "suggested_sources": "County maternal health coordinators, clinical mortality audit committees, and hospital administrators in Lamu.",
+      "next_steps": "Review maternal death audit reports (verbal autopsies) for these months to identify if these were preventable deaths caused by delays in seeking care vs. facility-based complications.",
+      "caveats": "Small denominators (live births) in low-volume counties make the MMR calculation highly sensitive to small changes in death counts."
+    },
+    {
+      "id": 3,
+      "title": "The C-Section Disparity: Unpacking Rates in Kirinyaga and Kiambu",
+      "county": "Kirinyaga, Kiambu, Nairobi",
+      "priority": "Medium",
+      "data_signal": "Consistently high C-section rates exceeding 35-40% in Kirinyaga (44.9% in Sept) and Kiambu (up to 39.7% in Oct).",
+      "why_it_matters": "Rates significantly above the WHO-recommended 10-15% may indicate over-medicalization, private-sector profit motives, or a lack of capacity for vaginal birth after cesarean (VBAC) in public facilities.",
+      "accountability_questions": "Is the high rate driven by private facilities, or are public referral hospitals failing to support low-risk deliveries? What are the clinical guidelines currently being implemented?",
+      "suggested_sources": "Obstetricians/Gynecologists association representatives, hospital administrators, and maternal health policy researchers.",
+      "next_steps": "Compare rates between sub-county public hospitals vs. private/faith-based facilities within these counties to see if the trend is localized to specific institution types.",
+      "caveats": "High C-section rates can also reflect high-risk referral centers receiving complicated cases from neighboring counties."
+    },
+    {
+      "id": 4,
+      "title": "Neonatal Mortality Surges in Nakuru: Investigating the 'Golden Hour' Gaps",
+      "county": "Nakuru",
+      "priority": "High",
+      "data_signal": "Neonatal deaths remained high, with a rate of 18.56/1k in October and 16.72/1k in September 2026.",
+      "why_it_matters": "A sustained high neonatal death rate indicates potential issues with newborn resuscitation capacity, thermal care, or infections in neonatal units (Kangaroo Mother Care programs).",
+      "accountability_questions": "Is there a breakdown in neonatal nursing staff-to-patient ratios? Are there stock-outs of essential medicines (e.g., surfactants or antibiotics for sepsis)?",
+      "suggested_sources": "Neonatal nursing staff, pediatricians, hospital medical boards, and quality assurance officers.",
+      "next_steps": "Investigate the status of Newborn Units (NBUs) in Nakuru; check maintenance logs for incubators and power/oxygen supply stability during the Aug-Oct period.",
+      "caveats": "Neonatal mortality is often driven by external factors like maternal health and nutrition, not just immediate postnatal care."
+    },
+    {
+      "id": 5,
+      "title": "Bungoma’s Maternal Mortality Spike: Data Inconsistencies and Resource Gaps",
+      "county": "Bungoma",
+      "priority": "High",
+      "data_signal": "Reported MMR jumped from 29.3 in August to 277.9 in October 2026, with a significant increase in total maternal deaths (1 in Aug to 11 in Oct).",
+      "why_it_matters": "A ten-fold increase in maternal deaths over a three-month period is a major public health signal requiring an urgent audit of emergency response systems.",
+      "accountability_questions": "What specific factors changed in October to explain the surge? Was there a labor strike, a equipment failure, or a shift in referral patterns during this period?",
+      "suggested_sources": "County health surveillance team, local civil society health advocates, and hospital leadership.",
+      "next_steps": "Cross-reference the 11 deaths in October with the facility-level reporting to see if the deaths are concentrated in one major referral center versus rural dispensaries.",
+      "caveats": "Provisional data; verify if October figures were delayed or aggregated from previous months, which might artificially inflate the monthly count."
+    }
+  ]
+}
